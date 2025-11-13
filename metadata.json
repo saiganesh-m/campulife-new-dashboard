@@ -1,0 +1,5 @@
+{
+  "name": "Campus.Life Dashboard",
+  "description": "A web dashboard for Campus.Life, providing a role-based portal for managing users, clubs, events, NSS hours, and analytics for educational institutions.",
+  "requestFramePermissions": []
+}
